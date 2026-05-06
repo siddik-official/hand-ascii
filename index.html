@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, height=device-height, initial-scale=1.0"
+    />
+    <title>Hand ASCII HUD</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div id="app">
+      <video id="video" autoplay playsinline muted></video>
+      <canvas id="canvas"></canvas>
+      <div id="scanlines"></div>
+
+      <div id="hud">
+        <div id="hud-tl"></div>
+        <div id="hud-tr"></div>
+
+        <div id="hud-bottom">
+          <div id="gesture-chips">
+            <div class="chip" id="chip-left">L: NONE</div>
+            <div class="chip" id="chip-right">R: NONE</div>
+          </div>
+          <div id="state-message"></div>
+        </div>
+
+        <div class="corner tl"></div>
+        <div class="corner tr"></div>
+        <div class="corner bl"></div>
+        <div class="corner br"></div>
+
+        <button id="embed-btn">EMBED</button>
+        <div id="embed-panel">
+          <div class="panel-title">EMBED CODE</div>
+          <textarea id="embed-code" readonly></textarea>
+          <div class="panel-note">HTTPS hosting + allow="camera" required.</div>
+          <button id="copy-embed">COPY EMBED CODE</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="gate">
+      <div class="gate-inner">
+        <div class="gate-title">HAND ASCII HUD</div>
+        <div class="gate-sub">FUTURISTIC HAND INTERFACE</div>
+        <button id="init-btn">INITIALIZE</button>
+        <div id="gate-status"></div>
+      </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/hands/hands.js"></script>
+    <script src="app.js" defer></script>
+  </body>
+</html>
